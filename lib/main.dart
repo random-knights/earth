@@ -6,9 +6,9 @@ void main() {
   runApp(const XyzEarthApp());
 }
 
-/// Keyless, open-source living globe + Planet Health Score for rand0m.ai.
+/// Keyless, open-source living globe + Planet Health Score by Random Knights.
 ///
-/// Reads ONLY public rand0m.ai Storage over plain HTTPS and falls back to
+/// Reads ONLY public Random Knights Storage over plain HTTPS and falls back to
 /// bundled representative data — no Firebase, no auth, no secrets.
 class XyzEarthApp extends StatelessWidget {
   const XyzEarthApp({super.key});
@@ -16,7 +16,7 @@ class XyzEarthApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'rand0m · xyz-earth',
+      title: 'Random Knights · Earth',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

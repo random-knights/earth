@@ -1,9 +1,9 @@
-# RUNBOOK - xyz-earth (human operator)
+# RUNBOOK - earth (human operator)
 
 For agent rules see `AGENTS.md`. `README.md` describes the globe itself; this is
 the operator path.
 
-xyz-earth is the standalone, public, extracted globe. Nothing here deploys to a
+earth (formerly xyz-earth) is the standalone, public, extracted globe. Nothing here deploys to a
 server: "shipping" means publishing a GitHub Release that open-source app stores
 can discover.
 
@@ -12,7 +12,7 @@ can discover.
 Flutter 3.38.3 lives at `C:\flutter` and `C:\flutter\bin` is on PATH.
 
 ```powershell
-cd C:\rand0m\xyz-earth
+cd earth
 flutter pub get
 flutter analyze
 flutter test
@@ -54,7 +54,7 @@ private dependency creeps in.
 `deploy-prod.yml` uses only the built-in `GITHUB_TOKEN` (`contents: write`) to
 create the Release. No repo secret is required.
 
-If a change needs a key, it does not belong here - it belongs in `xyz`.
+If a change needs a key, it does not belong here - it belongs in the app repo, `ai`.
 
 Org-wide: live keys are owner-laptop only at `C:\rand0m\.secrets\`. Never commit
 or print one.
@@ -70,4 +70,4 @@ or print one.
 
 ## Escalation
 
-The app is `xyz`. Architecture and ADRs live in `xyz-docs`.
+The app is the private `random-knights/ai` repo. Architecture and ADRs live in `xyz-docs`.

@@ -25,6 +25,9 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # Pinned to the toolchain in AGENTS.md. Unpinned stable moved past 3.47,
+          # which deprecates package:flutter/material.dart and fails analyze.
+          flutter-version: 3.38.3
           cache: true
 
       - name: Install dependencies
@@ -47,12 +50,12 @@ jobs:
       - name: Zip web bundle
         run: |
           cd build/web
-          zip -r "../../xyz-earth-web-${{ github.ref_name }}.zip" .
+          zip -r "../../earth-web-${{ github.ref_name }}.zip" .
 
       - name: Publish Release with the web bundle
         uses: softprops/action-gh-release@v2
         with:
-          files: xyz-earth-web-${{ github.ref_name }}.zip
+          files: earth-web-${{ github.ref_name }}.zip
           generate_release_notes: true
 
   # Optional desktop/Android packaging can be added here behind the same tag
