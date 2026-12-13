@@ -4,24 +4,22 @@
 
 <div align="center">
   <picture>
-    <img alt="Random Knights XYZ Earth" src="assets/readme-header.png">
+    <img alt="Random Knights Earth" src="assets/readme-header.png">
   </picture>
 
 <!-- HERO -->
 
-<h3 align="center" style="color:#ff4124">Random Knights | XYZ Earth</h3>
+<h3 align="center" style="color:#ff4124">Random Knights | Earth</h3>
 
   <p align="center">
-    🏫 <a href="https://rand0m.ai">rand0m.ai</a> 2025-2030 🛸 roswell, ga 🍑 <a href="https://randomknights.xyz">ᴚk.xyz</a> + <a href="https://randomknights.llc">ᴚk.llc</a> + <a href="https://randomknights.org">ᴚk.org</a> 🏰
-    <br />
-    🌝 <a href="https://randomly.engineering">randomly.engineering</a> & <a href="https://knightly.engineering">knightly.engineering</a> 🌚
+    🏫 <a href="https://randomknights.ai">ᴚk.ai</a> 2025-2030 🛸 roswell, ga 🍑 <a href="https://randomknights.xyz">ᴚk.xyz</a> + <a href="https://randomknights.llc">ᴚk.llc</a> + <a href="https://randomknights.org">ᴚk.org</a> 🏰
     <br />
     <br />
-    <a href="https://rand0m.ai/earth">View Demo</a>
+    <a href="https://randomknights.ai/earth">View Demo</a>
     ·
-    <a href="https://github.com/random-knights/xyz-earth/wiki">View Docs</a>
+    <a href="https://github.com/random-knights/earth/wiki">View Docs</a>
     ·
-    <a href="https://github.com/random-knights/xyz-earth/issues">Report Bug</a>
+    <a href="https://github.com/random-knights/earth/issues">Report Bug</a>
     <br />
   </p>
 </div>
@@ -29,17 +27,17 @@
 <!-- HERO GIF -->
 
 <p align="center">
-  <img alt="xyz-earth: E+ badge over a single globe" src="assets/eplus-header-v2.gif?v=20260913">
+  <img alt="Earth: E+ badge over a single globe" src="assets/eplus-header-v2.gif?v=20260913">
 </p>
 
 <!-- TITLE -->
 
-## <span style="color:#FAAFA5"><u> **XYZ-EARTH** </u></span>
+## <span style="color:#FAAFA5"><u> **EARTH** </u></span>
 
-> The living globe for [rand0m.ai](https://rand0m.ai) is **keyless, open-source, clone-and-run.**
+> The living globe for [randomknights.ai](https://randomknights.ai) is **keyless, open-source, clone-and-run.**
 
 A self-contained Flutter web app that renders Earth's real environmental signals
-as an animated globe with a **Planet Health Score**. It reads public rand0m.ai
+as an animated globe with a **Planet Health Score**. It reads public Random Knights
 Storage over plain HTTPS and ships with bundled representative data, so it
 **always renders offline**: **no keys, no auth, no Firebase, no private
 dependencies.**
@@ -60,13 +58,13 @@ dependencies.**
 One command from a fresh clone:
 
 ```bash
-git clone https://github.com/random-knights/xyz-earth.git && cd xyz-earth && flutter run -d chrome
+git clone https://github.com/random-knights/earth.git && cd earth && flutter run -d chrome
 ```
 
 (`flutter run` fetches dependencies itself; no accounts, no keys, no `.env`.)
 
 That's the whole setup. The globe boots from bundled representatives and upgrades
-to live data wherever a public rand0m.ai Storage object exists. There is nothing
+to live data wherever a public Random Knights Storage object exists. There is nothing
 to configure and no secret to provide.
 
 Build a static bundle (e.g. to host or to attach to a Release):
@@ -87,7 +85,7 @@ flutter build web
 
 ### How it stays keyless
 
-The viewer reads the public rand0m.ai Storage bucket directly:
+The viewer reads the public Random Knights Storage bucket directly:
 
 ```
 https://storage.googleapis.com/randomknights-xyz.firebasestorage.app/<object>
@@ -223,7 +221,7 @@ proposals, license questions, and layer requests.
 | Name        | :chipmunk: | Version  |             Description             |
 | ----------- | :--------: | :------: | :---------------------------------: |
 | Earth+      |     🌎     |  v1.2.1  |          Earth + Ai Impact          |
-| AiEDs       |     ⚡     |  v2.5.0  |        AI Energy Disclosure         |
+| AiEDs       |     ⚡     |  v2.5.1  |        AI Energy Disclosure         |
 | AI for Good |     ❤️     | &middot; | (ITU) &middot; (UN) Recommendations |
 
 <!-- STANDARD:END -->
@@ -234,8 +232,8 @@ proposals, license questions, and layer requests.
 
 ## <span style="color:#555555"><u> **OPERATING** </u></span>
 
-- [RUNBOOK.md](RUNBOOK.md) - humans: how it deploys (merging to main publishes
-  the live site), roll back, what breaks and how to fix it.
+- [RUNBOOK.md](RUNBOOK.md) - humans: how it releases (a pushed `v*` tag publishes
+  a GitHub Release; merging to main ships nothing), roll back, what breaks and how to fix it.
 - [AGENTS.md](AGENTS.md) - agents: the rules that apply in this repo.
 
 <!-- The AiEDs section below is GENERATED and reports the energy of developing
@@ -348,7 +346,7 @@ Energy and carbon are modeled estimates. Tree-Time and equivalents are education
 
 ## <span style="color:#555555"><u> **CONTACT** </u></span>
 
-If any issues arise, please draft a strongly worded email and <u>**never**</u> send it to: **admin@rand0m.ai**
+If any issues arise, please draft a strongly worded email and <u>**never**</u> send it to: **support@randomknights.ai**
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -526,12 +524,12 @@ If any issues arise, please draft a strongly worded email and <u>**never**</u> s
 
 <!-- DEVELOPMENT BADGES -->
 
-[ForDevs]: https://forthebadge.com/images/badges/built-by-developers.svg
-[ForDevs-url]: https://forthebadge.com
-[ForQAs]: https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=TESTED+BY&secondaryLabel=ENGINEERS&primaryBGColor=%23ff4124&secondaryBGColor=%23faafa5&primaryTextColor=%23FFFFFF&primaryFontSize=12&primaryFontWeight=600&primaryLetterSpacing=2&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryTextColor=%23FFFFFF&secondaryFontSize=12&secondaryFontWeight=900&secondaryLetterSpacing=2&secondaryFontFamily=Montserrat&secondaryTextTransform=uppercase&secondaryIcon=testinglibrary&secondaryIconColor=%23FFFFFF&secondaryIconSize=16&secondaryIconPosition=right
-[ForQAs-url]: https://forthebadge.com
-[ForScience]: https://forthebadge.com/images/badges/built-with-science.svg
-[ForScience-url]: https://forthebadge.com
+[ForDevs]: https://img.shields.io/badge/BUILT_BY-DEVELOPERS-faafa5?style=for-the-badge&labelColor=ff4124
+[ForDevs-url]: https://shields.io
+[ForQAs]: https://img.shields.io/badge/TESTED_BY-ENGINEERS-faafa5?style=for-the-badge&labelColor=ff4124&logo=testinglibrary&logoColor=white
+[ForQAs-url]: https://shields.io
+[ForScience]: https://img.shields.io/badge/BUILT_WITH-SCIENCE-faafa5?style=for-the-badge&labelColor=ff4124
+[ForScience-url]: https://shields.io
 [JavaScript]: https://img.shields.io/badge/JavaScript-e5bec8?style=for-the-badge&logo=javascript&logoColor=white
 [JavaScript-url]: https://www.javascript.com/
 [Node.js]: https://img.shields.io/badge/Node.js-e5bec8?style=for-the-badge&logo=node.js&logoColor=white
@@ -603,7 +601,7 @@ If any issues arise, please draft a strongly worded email and <u>**never**</u> s
 [Perplexity]: https://img.shields.io/badge/Perplexity-b1fec8?style=for-the-badge&logo=perplexity&logoColor=white
 [Perplexity-url]: https://www.perplexity.ai/
 [Rand0mAI]: https://img.shields.io/badge/Rand0m.AI-FF4124?style=for-the-badge
-[Rand0mAI-url]: https://rand0m.ai/
+[Rand0mAI-url]: https://randomknights.ai/
 [HuggingFace]: https://img.shields.io/badge/HuggingFace-b1fec8?style=for-the-badge&logo=huggingface&logoColor=white
 [HuggingFace-url]: https://www.huggingface.co/
 [Ollama]: https://img.shields.io/badge/Ollama-b1fec8?style=for-the-badge&logo=ollama&logoColor=white

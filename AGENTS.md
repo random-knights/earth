@@ -1,11 +1,11 @@
-# AGENTS - agent rules for xyz-earth
+# AGENTS - agent rules for earth
 
 Canonical rules live in `C:\rand0m\AGENTS.md` (the working-root standard). This
-file restates what an agent MUST follow here and adds the xyz-earth specifics.
+file restates what an agent MUST follow here and adds the earth specifics.
 If the two ever disagree, the working-root standard wins.
 
-xyz-earth is the standalone, PUBLIC, extracted globe. It is not the app; the app
-is `ruok` (rand0m.ai).
+earth (formerly xyz-earth) is the standalone, PUBLIC, extracted globe. It is not
+the app; the app is the private `random-knights/ai` repo (randomknights.ai).
 
 ## Owner ethos
 
@@ -50,7 +50,7 @@ that proves no secrets, no auth SDKs, and no private dependencies crept in. That
 guard is the point of the repo, not red tape:
 
 - **Never add a secret**, an auth SDK, or a private `rk_*` git dependency here.
-  If a change needs one, it does not belong in xyz-earth - it belongs in `ruok`.
+  If a change needs one, it does not belong in earth - it belongs in `ai`.
 - The guard failing is a real finding. Do not weaken it to make a PR pass.
 - Everything here is world-readable. Nothing internal, private, or unreleased.
 

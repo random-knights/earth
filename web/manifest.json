@@ -1,11 +1,11 @@
 {
-    "name": "xyz_earth",
-    "short_name": "xyz_earth",
+    "name": "Random Knights Earth",
+    "short_name": "Earth",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Living globe + Planet Health Score — keyless, open-source Earth viewer for rand0m.ai",
+    "description": "Living globe + Planet Health Score: keyless, open-source Earth viewer by Random Knights",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

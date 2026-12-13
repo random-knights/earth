@@ -1,8 +1,8 @@
-# Contributing to xyz-earth
+# Contributing to Earth
 
-Thanks for helping build the open, living globe. `xyz-earth` is the **keyless,
-open-source** Earth viewer for [rand0m.ai](https://rand0m.ai): the `earth2d`
-canvas globe + the Planet Health Score, reading public rand0m.ai Storage with
+Thanks for helping build the open, living globe. `earth` is the **keyless,
+open-source** Earth viewer for [randomknights.ai](https://randomknights.ai): the `earth2d`
+canvas globe + the Planet Health Score, reading public Random Knights Storage with
 bundled representative fallbacks. No keys, no auth, no private dependencies.
 
 By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).

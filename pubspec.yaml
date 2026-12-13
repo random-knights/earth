@@ -1,5 +1,5 @@
 name: xyz_earth
-description: "Living globe + Planet Health Score — a keyless, open-source Earth viewer for rand0m.ai."
+description: "Living globe + Planet Health Score: a keyless, open-source Earth viewer by Random Knights."
 publish_to: "none"
 version: 0.1.0+1
 
@@ -7,7 +7,7 @@ environment:
   sdk: ^3.6.0
 
 # KEYLESS BY DESIGN. Public packages only — no Firebase SDK, no auth, no envied,
-# no private git deps. The viewer reads public rand0m.ai Storage over plain HTTPS
+# no private git deps. The viewer reads public Random Knights Storage over plain HTTPS
 # and falls back to bundled representative assets. If you add a dependency, it
 # must come from pub.dev.
 dependencies:
